@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumi Salon｜浦添市の完全予約制フェイシャル・まつ毛サロン</title>
+<meta name="description" content="沖縄県浦添市の完全予約制の個人サロン「Lumi Salon」。フェイシャルケアとまつ毛ケアを、オーナーが一人で丁寧に。※架空のサロンによるデザイン制作例です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#352f2a;
+  --paper:#faf7f2;
+  --sand:#efe8dc;
+  --accent:#b5533f;
+  --mute:#7a7066;
+  --line:#ddd3c5;
+  --max:1080px;
+  --gutter:24px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--ink);background:var(--paper);line-height:1.95;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+
+/* header */
+header{position:absolute;top:0;left:0;right:0;z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:76px}
+.brand{font-family:"Noto Serif JP",serif;font-weight:700;font-size:20px;letter-spacing:.06em;text-decoration:none}
+header nav{display:flex;align-items:center;gap:28px}
+header nav a{text-decoration:none;font-size:13px;color:var(--mute)}
+header nav a:hover{color:var(--ink)}
+header nav a.btn-s{color:#fff;background:var(--accent);padding:9px 20px;font-weight:700}
+
+/* buttons */
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.04em;padding:16px 32px;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{background:#9c4333;border-color:#9c4333}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;background:var(--sand);overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero .copy{max-width:470px}
+.hero .sub{font-size:13px;letter-spacing:.16em;color:var(--mute);margin-bottom:22px}
+.hero h1{font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(30px,3.6vw,46px);line-height:1.5}
+.hero p.lead{margin-top:26px;max-width:24em}
+
+section{padding:120px 0}
+.label{font-size:12px;letter-spacing:.2em;color:var(--mute);margin-bottom:18px}
+h2{font-family:"Noto Serif JP",serif;font-size:clamp(26px,3.6vw,40px);line-height:1.55;font-weight:700}
+.lead{margin-top:24px;max-width:34em}
+
+/* 想い */
+.about .grid{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:center}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover}
+
+/* メニュー */
+.menu{background:var(--sand)}
+.menu .pair{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:64px}
+.menu .item img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.menu .item h3{font-family:"Noto Serif JP",serif;font-size:22px;margin-top:24px}
+.menu .item p{margin-top:8px;color:#4d453e;font-size:15px}
+.price{margin-top:72px;border-top:1px solid var(--ink)}
+.price .row{display:grid;grid-template-columns:1fr 100px 130px;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.price .row b{font-weight:700}
+.price .row span{color:var(--mute);font-size:14px}
+.price .row em{font-style:normal;font-weight:700;text-align:right}
+.note{margin-top:16px;font-size:13px;color:var(--mute)}
+
+/* オーナー */
+.owner .grid{display:grid;grid-template-columns:4fr 6fr;gap:80px;align-items:center}
+.owner img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.owner .name{margin-top:28px;font-weight:700}
+.owner .name span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+
+/* 声 */
+.voice{background:var(--sand)}
+.voice ul{list-style:none;margin-top:48px;max-width:760px;border-top:1px solid var(--ink)}
+.voice li{padding:28px 0;border-bottom:1px solid var(--line)}
+.voice li p{font-size:16px}
+.voice li span{display:block;margin-top:8px;font-size:13px;color:var(--mute)}
+
+/* 流れ */
+.flow .grid{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:start}
+.flow ol{list-style:none;margin-top:8px;border-top:1px solid var(--ink)}
+.flow li{padding:22px 0;border-bottom:1px solid var(--line)}
+.flow li b{display:block;font-size:18px}
+.flow li span{color:#4d453e;font-size:15px}
+
+/* アクセス */
+.access{background:var(--ink);color:var(--paper)}
+.access .label{color:#b9ada0}
+.access .grid{display:grid;grid-template-columns:6fr 5fr;gap:72px;align-items:center}
+.access img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.access dl{margin-top:32px;border-top:1px solid #5a514a}
+.access .row{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid #5a514a;font-size:15px}
+.access dt{color:#b9ada0}
+.access a{text-decoration:underline;text-underline-offset:3px}
+.access .btn.ghost{color:var(--paper);border-color:var(--paper)}
+.access .btn.ghost:hover{background:var(--paper);color:var(--ink)}
+
+footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--paper)}
+
+/* スマホの予約バー */
+.bar{display:none}
+
+@media(max-width:820px){
+  :root{--gutter:20px}
+  section{padding:80px 0}
+  header nav a:not(.btn-s){display:none}
+  .hero{flex-direction:column;align-items:stretch;min-height:0;padding-top:116px}
+  .hero .wrap{order:1}
+  .hero .copy{max-width:none}
+  .hero img{order:2;position:static;width:100%;height:auto;aspect-ratio:4/5;margin-top:48px;-webkit-mask-image:none;mask-image:none;object-position:62% center}
+  .about .grid,.owner .grid,.flow .grid,.access .grid{grid-template-columns:1fr;gap:40px}
+  .about img,.owner img{aspect-ratio:4/3}
+  .owner img{order:-1;aspect-ratio:4/5}
+  .menu .pair{grid-template-columns:1fr;gap:44px;margin-top:48px}
+  .price .row{grid-template-columns:1fr auto;gap:2px 12px}
+  .price .row span{grid-column:1;grid-row:2}
+  .price .row em{grid-column:2;grid-row:1 / span 2;align-self:center}
+  .actions .btn{flex:1 1 100%;text-align:center}
+  body{padding-bottom:68px}
+  .bar{display:grid;grid-template-columns:1.4fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--paper);border-top:1px solid var(--line)}
+  .bar a{text-align:center;text-decoration:none;font-size:13px;font-weight:700;padding:14px 4px}
+  .bar a.main{background:var(--accent);color:#fff}
+  .bar a+a{border-left:1px solid var(--line)}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Lumi Salon</a>
+    <nav>
+      <a href="#about">想い</a>
+      <a href="#menu">メニュー</a>
+      <a href="#owner">オーナー</a>
+      <a href="#access">アクセス</a>
+      <a class="btn-s" href="#" data-link="line">LINEで予約</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <img src="images/hero.png" alt="窓からやわらかな光が入る、Lumi Salonの施術室">
+    <div class="wrap">
+      <div class="copy">
+        <p class="sub">浦添市｜完全予約制の個人サロン</p>
+        <h1>ひとりの時間を、<br>ていねいに整える。</h1>
+        <p class="lead">フェイシャルケアとまつ毛ケア。オーナーが、はじめから終わりまで一人で担当します。</p>
+        <div class="actions">
+          <a class="btn primary" href="#" data-link="line">LINEで予約する</a>
+          <a class="btn ghost" href="#" data-link="instagram">Instagramを見る</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="about" id="about">
+    <div class="wrap grid">
+      <img src="images/entrance.png" alt="緑に囲まれたLumi Salonの入口" loading="lazy">
+      <div>
+        <p class="label">01　想い</p>
+        <h2>忙しい日々の合間に、<br>自分に戻れる場所を。</h2>
+        <p class="lead">一日に迎えるお客様は、わずかです。予約の時間はすべて、あなた一人のために使います。急がず、話しすぎず、ただ心地よく。お帰りのときに、肩の力が少し抜けていることを目指しています。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <p class="label">02　メニュー</p>
+      <h2>肌と目元、<br>どちらも丁寧に。</h2>
+
+      <div class="pair">
+        <div class="item">
+          <img src="images/facial.png" alt="フェイシャルケアの施術" loading="lazy">
+          <h3>フェイシャルケア</h3>
+          <p>カウンセリングで肌の状態を確かめ、その日の肌に合わせて、ゆっくり整えます。</p>
+        </div>
+        <div class="item">
+          <img src="images/lash.png" alt="まつ毛ケアの施術" loading="lazy">
+          <h3>まつ毛ケア</h3>
+          <p>自まつ毛をいたわりながら、ナチュラルに、すっきりと目元を引き上げます。</p>
+        </div>
+      </div>
+
+      <div class="price">
+        <div class="row"><b>フェイシャルケア</b><span>60分</span><em>¥9,800</em></div>
+        <div class="row"><b>フェイシャルケア</b><span>90分</span><em>¥13,800</em></div>
+        <div class="row"><b>まつ毛ケア</b><span>60分</span><em>¥7,800</em></div>
+        <div class="row"><b>フェイシャル＋まつ毛ケア</b><span>120分</span><em>¥16,500</em></div>
+      </div>
+      <p class="note">※料金は税込です。すべて架空の内容です。</p>
+    </div>
+  </section>
+
+  <section class="owner" id="owner">
+    <div class="wrap grid">
+      <img src="images/owner.png" alt="オーナーの宮城ひより" loading="lazy">
+      <div>
+        <p class="label">03　オーナー</p>
+        <h2>「また来たい」と思える<br>場所でありたい。</h2>
+        <p class="lead">浦添市で生まれ育ち、美容の道に進みました。大きなサロンで経験を積んだのち、一人ひとりと向き合う時間を大切にしたくて、この小さなサロンを開きました。肌のことも、目元のことも、気軽にご相談ください。</p>
+        <p class="name">宮城 ひより<span>オーナー・施術担当（架空の人物）</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="voice">
+    <div class="wrap">
+      <p class="label">04　お客様の声</p>
+      <h2>通ってくださっている<br>方から。</h2>
+      <ul>
+        <li><p>施術のあいだ、本当に眠ってしまいました。終わったあと、顔が軽くなっていて驚きです。</p><span>30代・会社員（架空）</span></li>
+        <li><p>まつ毛が自然なのに、目元が明るく見えます。朝のメイクが楽になりました。</p><span>20代・接客業（架空）</span></li>
+        <li><p>完全予約制なので、人目を気にせず、落ち着いて過ごせます。</p><span>40代・自営業（架空）</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="flow">
+    <div class="wrap grid">
+      <div>
+        <p class="label">05　ご予約の流れ</p>
+        <h2>予約は、<br>LINEから。</h2>
+        <p class="lead">公式LINEに、ご希望の日時とメニューを送ってください。お電話でも承ります。</p>
+        <div class="actions">
+          <a class="btn primary" href="#" data-link="line">LINEで予約する</a>
+          <a class="btn ghost" href="tel:0980000000">電話で予約する</a>
+        </div>
+      </div>
+      <ol>
+        <li><b>LINEを追加して、日時を送る</b><span>メニューとご希望の日時を、メッセージで送ってください。</span></li>
+        <li><b>予約確定のご連絡</b><span>空き状況を確認して、当日までにお返事します。</span></li>
+        <li><b>ご来店</b><span>手ぶらで大丈夫です。カウンセリングから始めます。</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="access" id="access">
+    <div class="wrap grid">
+      <div>
+        <p class="label">06　アクセス</p>
+        <h2>浦添市の、<br>小さなサロン。</h2>
+        <dl>
+          <div class="row"><dt>住所</dt><dd>〒901-0000<br>沖縄県浦添市○○1-2-3　ルミビル2階（架空）</dd></div>
+          <div class="row"><dt>電話</dt><dd><a href="tel:0980000000">098-000-0000</a>（架空）</dd></div>
+          <div class="row"><dt>営業時間</dt><dd>10:00〜19:00（最終受付 17:00）</dd></div>
+          <div class="row"><dt>定休日</dt><dd>不定休（完全予約制）</dd></div>
+          <div class="row"><dt>駐車場</dt><dd>1台分あり（要予約）</dd></div>
+        </dl>
+        <div class="actions">
+          <a class="btn primary" href="#" data-link="line">LINEで予約する</a>
+          <a class="btn ghost" href="#" data-link="instagram">Instagramを見る</a>
+        </div>
+      </div>
+      <img src="images/amenities.png" alt="サロンのトレーとタオル、ハイビスカス" loading="lazy">
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">このページは、架空のサロン「Lumi Salon」によるデザイン制作例です。住所・電話番号・料金・お客様の声・オーナーを含む掲載情報はすべて架空で、実在の店舗・人物とは関係ありません。掲載画像は画像生成によるイメージです。</div>
+</footer>
+
+<nav class="bar" aria-label="ご予約">
+  <a class="main" href="#" data-link="line">LINEで予約</a>
+  <a href="#" data-link="instagram">Instagram</a>
+  <a href="tel:0980000000">電話</a>
+</nav>
+
+</body>
+</html>
