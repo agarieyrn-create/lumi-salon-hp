@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lumi Salon｜浦添市の完全予約制フェイシャル・まつ毛サロン</title>
 <meta name="description" content="沖縄県浦添市の完全予約制の個人サロン「Lumi Salon」。フェイシャルケアとまつ毛ケアを、オーナーが一人で丁寧に。※架空のサロンによるデザイン制作例です。">
+<link rel="canonical" href="https://agarieyrn-create.github.io/lumi-salon-hp/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Lumi Salon｜浦添市の完全予約制フェイシャル・まつ毛サロン">
+<meta property="og:description" content="沖縄県浦添市の完全予約制の個人サロン「Lumi Salon」。フェイシャルケアとまつ毛ケアを、オーナーが一人で丁寧に。※架空のサロンによるデザイン制作例です。">
+<meta property="og:url" content="https://agarieyrn-create.github.io/lumi-salon-hp/">
+<meta property="og:image" content="https://agarieyrn-create.github.io/lumi-salon-hp/images/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b5533f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
@@ -27,7 +36,7 @@ a{color:inherit}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
 
 /* header */
-header{position:absolute;top:0;left:0;right:0;z-index:5}
+header{position:relative;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;justify-content:space-between;align-items:center;height:76px}
 .brand{font-family:"Noto Serif JP",serif;font-weight:700;font-size:20px;letter-spacing:.06em;text-decoration:none}
 header nav{display:flex;align-items:center;gap:28px}
@@ -44,7 +53,7 @@ header nav a.btn-s{color:#fff;background:var(--accent);padding:9px 20px;font-wei
 .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
 
 /* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:center;background:var(--sand);overflow:hidden}
+.hero{position:relative;min-height:calc(100svh - 77px);display:flex;align-items:center;background:var(--sand);overflow:hidden}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center}
 .hero .wrap{position:relative;z-index:2;width:100%}
 .hero .copy{max-width:470px}
@@ -95,6 +104,10 @@ h2{font-family:"Noto Serif JP",serif;font-size:clamp(26px,3.6vw,40px);line-heigh
 .flow li span{color:#4d453e;font-size:15px}
 
 /* アクセス */
+.faq{margin-top:40px;max-width:760px;border-top:1px solid var(--ink)}
+.faq div{padding:20px 0;border-bottom:1px solid var(--line)}
+.faq b{display:block}
+.faq span{font-size:15px;color:#4d453e}
 .access{background:var(--ink);color:var(--paper)}
 .access .label{color:#b9ada0}
 .access .grid{display:grid;grid-template-columns:6fr 5fr;gap:72px;align-items:center}
@@ -115,7 +128,7 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
   :root{--gutter:20px}
   section{padding:80px 0}
   header nav a:not(.btn-s){display:none}
-  .hero{flex-direction:column;align-items:stretch;min-height:0;padding-top:116px}
+  .hero{flex-direction:column;align-items:stretch;min-height:0;padding-top:48px}
   .hero .wrap{order:1}
   .hero .copy{max-width:none}
   .hero img{order:2;position:static;width:100%;height:auto;aspect-ratio:4/5;margin-top:48px;-webkit-mask-image:none;mask-image:none;object-position:62% center}
@@ -250,10 +263,24 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
     </div>
   </section>
 
+  <section class="qa" id="faq" data-bg="#f5ece4">
+    <div class="wrap">
+      <p class="label">06　よくあるご質問</p>
+      <h2>はじめての方へ</h2>
+      <div class="faq">
+        <div><b>初回はどのくらい時間がかかりますか？</b><span>カウンセリングを含めて、メニューの時間＋15分ほどです。</span></div>
+        <div><b>キャンセル料はかかりますか？</b><span>前日までのご連絡は無料です。当日のキャンセルは、料金の50%を頂戴します。</span></div>
+        <div><b>支払い方法は？</b><span>現金、クレジットカード、QRコード決済に対応しています。</span></div>
+        <div><b>施術のあと、メイクをして帰れますか？</b><span>はい。パウダールームをご用意しています。</span></div>
+      </div>
+      <p class="note">※料金・規定を含め、すべて架空の内容です。</p>
+    </div>
+  </section>
+
   <section class="access" id="access">
     <div class="wrap grid">
       <div>
-        <p class="label">06　アクセス</p>
+        <p class="label">07　アクセス</p>
         <h2>浦添市の、<br>小さなサロン。</h2>
         <dl>
           <div class="row"><dt>住所</dt><dd>〒901-0000<br>沖縄県浦添市○○1-2-3　ルミビル2階（架空）</dd></div>
@@ -282,6 +309,7 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
   <a href="tel:0980000000">電話</a>
 </nav>
 
+<script src="links.js" defer></script>
 <script src="motion.js" defer></script>
 </body>
 </html>
