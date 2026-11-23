@@ -14,6 +14,9 @@
 <meta property="og:image" content="https://agarieyrn-create.github.io/lumi-salon-hp/images/ogp.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b5533f'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"Lumi Salon（架空）","address":{"@type":"PostalAddress","addressRegion":"沖縄県","addressLocality":"浦添市","streetAddress":"○○1-2-3"},"telephone":"098-000-0000","openingHours":"Mo-Su 10:00-19:00","priceRange":"¥7,800〜¥16,500"}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
@@ -23,7 +26,7 @@
   --paper:#faf7f2;
   --sand:#efe8dc;
   --accent:#b5533f;
-  --mute:#7a7066;
+  --mute:#6a6158;
   --line:#ddd3c5;
   --max:1080px;
   --gutter:24px;
@@ -54,12 +57,12 @@ header nav a.btn-s{color:#fff;background:var(--accent);padding:9px 20px;font-wei
 
 /* hero */
 .hero{position:relative;min-height:calc(100svh - 77px);display:flex;align-items:center;background:var(--sand);overflow:hidden}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% center}
 .hero .wrap{position:relative;z-index:2;width:100%}
-.hero .copy{max-width:470px}
+.hero .copy{max-width:420px}
 .hero .sub{font-size:13px;letter-spacing:.16em;color:var(--mute);margin-bottom:22px}
 .hero h1{font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(30px,3.6vw,46px);line-height:1.5}
-.hero p.lead{margin-top:26px;max-width:24em}
+.hero p.lead{margin-top:26px;max-width:21em}
 
 section{padding:120px 0}
 .label{font-size:12px;letter-spacing:.2em;color:var(--mute);margin-bottom:18px}
@@ -183,7 +186,7 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
 
   <section class="about" id="about" data-bg="#faf7f2">
     <div class="wrap grid">
-      <img src="images/entrance.webp" alt="緑に囲まれたLumi Salonの入口" loading="lazy" decoding="async">
+      <img src="images/amenities.webp" alt="サロンのトレーとタオル、ハイビスカス" loading="lazy" decoding="async">
       <div>
         <p class="label">01　想い</p>
         <h2>忙しい日々の合間に、<br>自分に戻れる場所を。</h2>
@@ -225,7 +228,7 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
       <img src="images/owner.webp" alt="オーナーの宮城ひより" loading="lazy" decoding="async">
       <div>
         <p class="label">03　オーナー</p>
-        <h2>「また来たい」と思える<br>場所でありたい。</h2>
+        <h2>肌のことも、目元のことも、<br>気軽に話せる人でいたい。</h2>
         <p class="lead">浦添市で生まれ育ち、美容の道に進みました。大きなサロンで経験を積んだのち、一人ひとりと向き合う時間を大切にしたくて、この小さなサロンを開きました。肌のことも、目元のことも、気軽にご相談ください。</p>
         <p class="name">宮城 ひより<span>オーナー・施術担当（架空の人物）</span></p>
       </div>
@@ -235,7 +238,7 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
   <section class="voice" data-bg="#f2e3da">
     <div class="wrap">
       <p class="label">04　お客様の声</p>
-      <h2>通ってくださっている<br>方から。</h2>
+      <h2>施術を受けた方の、<br>ひとこと。</h2>
       <ul>
         <li><p>施術のあいだ、本当に眠ってしまいました。終わったあと、顔が軽くなっていて驚きです。</p><span>30代・会社員（架空）</span></li>
         <li><p>まつ毛が自然なのに、目元が明るく見えます。朝のメイクが楽になりました。</p><span>20代・接客業（架空）</span></li>
@@ -252,7 +255,7 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
         <p class="lead">公式LINEに、ご希望の日時とメニューを送ってください。お電話でも承ります。</p>
         <div class="actions">
           <a class="btn primary" href="#" data-link="line">LINEで予約する</a>
-          <a class="btn ghost" href="tel:0980000000">電話で予約する</a>
+          <a class="btn ghost" href="tel:0980000000">電話で予約する　098-000-0000</a>
         </div>
       </div>
       <ol>
@@ -294,7 +297,7 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
           <a class="btn ghost" href="#" data-link="instagram">Instagramを見る</a>
         </div>
       </div>
-      <img src="images/amenities.webp" alt="サロンのトレーとタオル、ハイビスカス" loading="lazy" decoding="async">
+      <img src="images/entrance.webp" alt="緑に囲まれたLumi Salonの入口（ルミビル2階）" loading="lazy" decoding="async">
     </div>
   </section>
 </main>
