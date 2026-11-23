@@ -134,8 +134,10 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
   .bar a+a{border-left:1px solid var(--line)}
 }
 </style>
+<link rel="stylesheet" href="motion.css">
+<link rel="preload" as="image" href="images/hero.webp">
 </head>
-<body>
+<body data-fx="">
 
 <header>
   <div class="wrap">
@@ -152,7 +154,7 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
 
 <main id="top">
   <div class="hero">
-    <img src="images/hero.png" alt="窓からやわらかな光が入る、Lumi Salonの施術室">
+    <img fetchpriority="high" decoding="async" src="images/hero.webp" alt="窓からやわらかな光が入る、Lumi Salonの施術室">
     <div class="wrap">
       <div class="copy">
         <p class="sub">浦添市｜完全予約制の個人サロン</p>
@@ -166,9 +168,9 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
     </div>
   </div>
 
-  <section class="about" id="about">
+  <section class="about" id="about" data-bg="#faf7f2">
     <div class="wrap grid">
-      <img src="images/entrance.png" alt="緑に囲まれたLumi Salonの入口" loading="lazy">
+      <img src="images/entrance.webp" alt="緑に囲まれたLumi Salonの入口" loading="lazy" decoding="async">
       <div>
         <p class="label">01　想い</p>
         <h2>忙しい日々の合間に、<br>自分に戻れる場所を。</h2>
@@ -177,19 +179,19 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
     </div>
   </section>
 
-  <section class="menu" id="menu">
+  <section class="menu" id="menu" data-bg="#f5e8e0">
     <div class="wrap">
       <p class="label">02　メニュー</p>
       <h2>肌と目元、<br>どちらも丁寧に。</h2>
 
       <div class="pair">
         <div class="item">
-          <img src="images/facial.png" alt="フェイシャルケアの施術" loading="lazy">
+          <img src="images/facial.webp" alt="フェイシャルケアの施術" loading="lazy" decoding="async">
           <h3>フェイシャルケア</h3>
           <p>カウンセリングで肌の状態を確かめ、その日の肌に合わせて、ゆっくり整えます。</p>
         </div>
         <div class="item">
-          <img src="images/lash.png" alt="まつ毛ケアの施術" loading="lazy">
+          <img src="images/lash.webp" alt="まつ毛ケアの施術" loading="lazy" decoding="async">
           <h3>まつ毛ケア</h3>
           <p>自まつ毛をいたわりながら、ナチュラルに、すっきりと目元を引き上げます。</p>
         </div>
@@ -205,9 +207,9 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
     </div>
   </section>
 
-  <section class="owner" id="owner">
+  <section class="owner" id="owner" data-bg="#f7ece6">
     <div class="wrap grid">
-      <img src="images/owner.png" alt="オーナーの宮城ひより" loading="lazy">
+      <img src="images/owner.webp" alt="オーナーの宮城ひより" loading="lazy" decoding="async">
       <div>
         <p class="label">03　オーナー</p>
         <h2>「また来たい」と思える<br>場所でありたい。</h2>
@@ -217,7 +219,7 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
     </div>
   </section>
 
-  <section class="voice">
+  <section class="voice" data-bg="#f2e3da">
     <div class="wrap">
       <p class="label">04　お客様の声</p>
       <h2>通ってくださっている<br>方から。</h2>
@@ -229,7 +231,7 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
     </div>
   </section>
 
-  <section class="flow">
+  <section class="flow" data-bg="#faf5ef">
     <div class="wrap grid">
       <div>
         <p class="label">05　ご予約の流れ</p>
@@ -265,7 +267,7 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
           <a class="btn ghost" href="#" data-link="instagram">Instagramを見る</a>
         </div>
       </div>
-      <img src="images/amenities.png" alt="サロンのトレーとタオル、ハイビスカス" loading="lazy">
+      <img src="images/amenities.webp" alt="サロンのトレーとタオル、ハイビスカス" loading="lazy" decoding="async">
     </div>
   </section>
 </main>
@@ -280,5 +282,6 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
   <a href="tel:0980000000">電話</a>
 </nav>
 
+<script src="motion.js" defer></script>
 </body>
 </html>
