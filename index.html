@@ -153,6 +153,18 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
 <link rel="stylesheet" href="motion.css">
 <link rel="preload" as="image" href="images/hero.webp">
 <link rel="stylesheet" href="extra.css">
+
+<style>
+.scene-gallery{background:#f8f1eb;color:#41332c;padding:clamp(40px,6vw,84px) 0}
+.scene-gallery h2{font-size:clamp(1.45rem,3.2vw,2.3rem);line-height:1.35;margin:0 0 .5em}
+.scene-gallery .scene-lead{margin:0 0 1.5rem;line-height:1.7;max-width:62ch}
+.scene-gallery .scene-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,26px)}
+.scene-gallery figure{margin:0;min-width:0}
+.scene-gallery img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
+.scene-gallery figcaption{font-size:.9rem;line-height:1.5;padding-top:.5rem}
+.scene-gallery .scene-credit{font-size:.76rem;line-height:1.6;margin-top:1.2rem;opacity:.82}
+@media(max-width:720px){.scene-gallery .scene-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 </head>
 <body data-fx="">
 
@@ -278,6 +290,13 @@ footer{padding:36px 0 40px;font-size:12px;color:var(--mute);background:var(--pap
       </div>
     </div>
   </section>
+
+<section class="scene-gallery" aria-labelledby="scene-gallery-heading"><div class="wrap"><h2 id="scene-gallery-heading">ご来店から施術まで</h2><p class="scene-lead">初めての方へ。お迎えするスペースと、施術前に整える道具をご紹介します。</p><div class="scene-grid">
+<figure><img src="images/detail-welcome-tea.webp" alt="カウンセリングを行う席" width="758" height="502" loading="lazy" decoding="async"><figcaption>カウンセリングを行う席</figcaption></figure>
+<figure><img src="images/detail-lash-prep.webp" alt="施術前に整えるまつ毛ケアの道具" width="758" height="502" loading="lazy" decoding="async"><figcaption>施術前に整えるまつ毛ケアの道具</figcaption></figure>
+<figure><img src="images/detail-private-room.webp" alt="カーテンのある個室の施術スペース" width="758" height="502" loading="lazy" decoding="async"><figcaption>カーテンのある個室の施術スペース</figcaption></figure>
+<figure><img src="images/detail-fresh-linen.webp" alt="一人ずつ用意する清潔なリネン" width="758" height="502" loading="lazy" decoding="async"><figcaption>一人ずつ用意する清潔なリネン</figcaption></figure>
+</div><p class="scene-credit">このセクションの写真は架空の制作例に合わせたAI生成イメージです。</p></div></section>
 
   <section class="qa" id="faq" data-bg="#f5ece4">
     <div class="wrap">
