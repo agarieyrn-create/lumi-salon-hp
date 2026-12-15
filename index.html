@@ -174,7 +174,14 @@ h1,h2,h3{line-break:strict;text-wrap:balance;overflow-wrap:anywhere}
 a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:720px){.pf-path{justify-content:flex-start;gap:5px 16px;font-size:14px}.pf-path a:has(img){width:100%}.pf-path a img{width:25%;max-width:100px}h1,h2,h3{word-break:normal}html{scroll-padding-top:80px}}
 </style>
-</head>
+<style>
+.pf-path{background:#fff9f5;color:#713e37;padding:clamp(18px,3vw,38px) 5%;gap:10px clamp(22px,5vw,90px);font-family:serif}
+.pf-path a:not(.pf-home){font-size:clamp(14px,1.35vw,18px);min-height:48px;line-height:1.6;letter-spacing:.025em}
+.pf-path a img{width:clamp(90px,11vw,160px);}
+.pf-path a:focus-visible,.pf-home:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(max-width:720px){.pf-path{gap:6px 18px}.pf-path a img{width:23%;max-width:78px}.pf-path a:not(.pf-home){font-size:14px}.pf-path a:has(img)+a:has(img){padding-top:8px;border-top:1px solid #8884}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;transition:none!important}html{scroll-behavior:auto!important}}
+</style></head>
 <body data-fx="">
 
 <header>
@@ -197,10 +204,10 @@ a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-
       <div class="copy">
         <p class="sub">浦添市｜完全予約制の個人サロン</p>
         <h1>ひとりの時間を、<br>ていねいに整える。</h1>
-        <p class="lead">フェイシャルケアとまつ毛ケア。オーナーが、はじめから終わりまで一人で担当します。</p>
+        <p class="lead">フェイシャルケアとまつ毛ケア。初回は施術に加え、15分ほど肌や目元のお悩みを伺います。</p>
         <div class="actions">
           <a class="btn primary" href="#" data-link="line">LINEで予約する</a>
-          <a class="btn ghost" href="#" data-link="instagram">Instagramを見る</a>
+          <a class="btn ghost" href="#menu">肌と目元のメニュー</a>
         </div>
       </div>
     </div>
@@ -209,7 +216,7 @@ a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-
   
 <div class="pf-path"><a href="#menu"><img src="images/lash.webp" alt="" loading="lazy" decoding="async">施術メニューと料金 →</a>
 <a href="#owner"><img src="images/owner.webp" alt="" loading="lazy" decoding="async">担当者の紹介 →</a>
-<a class="pf-home" href="https://agarieyrn-create.github.io/#work-lumi-salon-hp">← 制作実績一覧に戻る</a></div>
+</div>
 <section class="about" id="about" data-bg="#faf7f2">
     <div class="wrap grid">
       <img width="1536" height="1024" src="images/amenities.webp" alt="サロンのトレーとタオル、ハイビスカス" loading="lazy" decoding="async">
